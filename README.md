@@ -41,7 +41,7 @@ python password_generator.py
 
 📸 Sample Output
 
-'''text
+```text
 Welcome to Password Generator!
 How many letters would you like  to include in your password?
 4
@@ -50,12 +50,9 @@ How many symbols would you like to  include in your password?
 How many numbers would you like to include in your password?
 3
 TeF7+#8M2
-'''
-
+```
 Note: The generated password will be different each time.
 
 👨‍💻 Author
-
 bhanusree rajdhar
-
 Created as a beginner Python programming project.
