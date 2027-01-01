@@ -1,10 +1,10 @@
 # password-generator
 
- A random password generator using Python.
+  A random password generator using Python.
 
 📌 About the Project
 
-This is a simple Password Generator developed using Python. The user can choose the number of letters, symbols, and numbers to include in the password. The program generates a random password.
+ This is a simple Password Generator developed using Python. The user can choose the number of letters, symbols, and numbers to include in the password. The program generates a     random password.
 
 🔐 Features
 
