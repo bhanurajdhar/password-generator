@@ -41,7 +41,7 @@ python password_generator.py
 
 📸 Sample Output
 
-'''
+'''text
 Welcome to Password Generator!
 How many letters would you like  to include in your password?
 4
