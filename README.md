@@ -56,4 +56,5 @@ Note: The generated password will be different each time.
 👨‍💻 Author
 
 bhanusree rajdhar
+
 Created as a beginner Python programming project.
